@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 40" width="168" height="40" role="img" aria-label="GITHUB">
+  <title>GITHUB</title>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    @keyframes blinkDot {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.25; }
+    }
+    .blink { animation: blinkDot 1.3s steps(1, end) infinite; }
+    @keyframes pulseSlow {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .pulse { animation: pulseSlow 2.2s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .blink, .pulse { animation: none !important; opacity: 1 !important; }
+      animate, animateTransform { display: none !important; }
+    }</style>
+  <rect width="168" height="40" fill="#0d1117"/>
+  <g shape-rendering="crispEdges">
+    <!-- Arcade button shadow -->
+    <rect x="6" y="6" width="158" height="32" fill="#0a0e1a"/>
+    <!-- Outer pixel bevel -->
+    <rect x="2" y="2" width="160" height="32" fill="#38ef7d"/>
+    <rect x="4" y="4" width="156" height="28" fill="#0d2b1c"/>
+    <!-- Top highlight -->
+    <rect x="4" y="4" width="156" height="2" fill="#ffffff" opacity="0.22"/>
+    <rect x="20.4" y="12.0" width="2.2" height="2.2" fill="#38ef7d"/>
+      <rect x="24.8" y="12.0" width="4.4" height="2.2" fill="#38ef7d"/>
+      <rect x="31.400000000000002" y="12.0" width="2.2" height="2.2" fill="#38ef7d"/>
+      <rect x="18.2" y="14.2" width="17.6" height="2.2" fill="#38ef7d"/>
+      <rect x="16.0" y="16.4" width="4.4" height="2.2" fill="#38ef7d"/>
+      <rect x="22.6" y="16.4" width="8.8" height="2.2" fill="#38ef7d"/>
+      <rect x="33.6" y="16.4" width="4.4" height="2.2" fill="#38ef7d"/>
+      <rect x="16.0" y="18.6" width="22.0" height="2.2" fill="#38ef7d"/>
+      <rect x="18.2" y="20.8" width="17.6" height="2.2" fill="#38ef7d"/>
+      <rect x="20.4" y="23.0" width="4.4" height="2.2" fill="#38ef7d"/>
+      <rect x="29.200000000000003" y="23.0" width="4.4" height="2.2" fill="#38ef7d"/>
+      <rect x="18.2" y="25.200000000000003" width="2.2" height="2.2" fill="#38ef7d"/>
+      <rect x="24.8" y="25.200000000000003" width="4.4" height="2.2" fill="#38ef7d"/>
+      <rect x="33.6" y="25.200000000000003" width="2.2" height="2.2" fill="#38ef7d"/>
+    <rect x="148" y="15" width="4" height="6" fill="#38ef7d" class="blink"/>
+  </g>
+  <text x="52" y="22.5" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#e2e8f0">GITHUB</text>
+</svg>

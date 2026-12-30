@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 96" width="430" height="96" role="img" aria-labelledby="ct-nuzulna-light">
+  <title id="ct-nuzulna-light">CART-01 — NUZULNA (MODULAR BACKEND PLATFORM)</title>
+  <desc id="cd-nuzulna-light">16-bit cartridge label for NUZULNA — MODULAR BACKEND PLATFORM (190+ APIs).</desc>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    @keyframes blinkDot {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.25; }
+    }
+    .blink { animation: blinkDot 1.3s steps(1, end) infinite; }
+    @keyframes pulseSlow {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .pulse { animation: pulseSlow 2.2s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .blink, .pulse { animation: none !important; opacity: 1 !important; }
+      animate, animateTransform { display: none !important; }
+    }</style>
+  <rect width="430" height="96" fill="#ffffff"/>
+  <g shape-rendering="crispEdges">
+    <!-- Shadow -->
+    <rect x="8" y="8" width="418" height="84" fill="#b8b19f"/>
+    <!-- Cartridge body -->
+    <rect x="4" y="4" width="418" height="84" fill="#e8e3d5"/>
+    <rect x="4" y="4" width="418" height="3" fill="#faf7f0"/>
+    <rect x="18" y="8" width="5" height="6" fill="#b8b19f"/><rect x="28" y="8" width="5" height="6" fill="#b8b19f"/><rect x="38" y="8" width="5" height="6" fill="#b8b19f"/><rect x="48" y="8" width="5" height="6" fill="#b8b19f"/><rect x="58" y="8" width="5" height="6" fill="#b8b19f"/><rect x="68" y="8" width="5" height="6" fill="#b8b19f"/>
+    <!-- Top serial strip -->
+    <rect x="92" y="7" width="318" height="10" fill="#2b2d42"/>
+    <rect x="92" y="7" width="6" height="10" fill="#2563eb"/>
+    <!-- Inner label screen -->
+    <rect x="12" y="20" width="406" height="62" fill="#2b2d42"/>
+    <rect x="14" y="22" width="402" height="58" fill="#2563eb"/>
+    <rect x="16" y="24" width="398" height="54" fill="#f6f3eb"/>
+    <!-- Left genre color block -->
+    <rect x="16" y="24" width="64" height="54" fill="#dbe6f5"/>
+    <rect x="80" y="24" width="2" height="54" fill="#2563eb"/>
+    <!-- Pixel Icon -->
+    <rect x="44" y="30" width="8" height="4" fill="#2563eb"/>
+      <rect x="40" y="34" width="4" height="4" fill="#2563eb"/>
+      <rect x="44" y="34" width="8" height="4" fill="#fbbf24"/>
+      <rect x="52" y="34" width="4" height="4" fill="#2563eb"/>
+      <rect x="36" y="38" width="4" height="4" fill="#2563eb"/>
+      <rect x="40" y="38" width="16" height="4" fill="#fbbf24"/>
+      <rect x="56" y="38" width="4" height="4" fill="#2563eb"/>
+      <rect x="32" y="42" width="4" height="4" fill="#2563eb"/>
+      <rect x="36" y="42" width="24" height="4" fill="#fbbf24"/>
+      <rect x="60" y="42" width="4" height="4" fill="#2563eb"/>
+      <rect x="28" y="46" width="40" height="4" fill="#2563eb"/>
+      <rect x="32" y="50" width="4" height="4" fill="#2563eb"/>
+      <rect x="44" y="50" width="8" height="4" fill="#2563eb"/>
+      <rect x="60" y="50" width="4" height="4" fill="#2563eb"/>
+      <rect x="32" y="54" width="4" height="4" fill="#2563eb"/>
+      <rect x="40" y="54" width="4" height="4" fill="#1e293b"/>
+      <rect x="44" y="54" width="8" height="4" fill="#2563eb"/>
+      <rect x="52" y="54" width="4" height="4" fill="#1e293b"/>
+      <rect x="60" y="54" width="4" height="4" fill="#2563eb"/>
+      <rect x="32" y="58" width="4" height="4" fill="#2563eb"/>
+      <rect x="44" y="58" width="8" height="4" fill="#2563eb"/>
+      <rect x="60" y="58" width="4" height="4" fill="#2563eb"/>
+      <rect x="32" y="62" width="4" height="4" fill="#2563eb"/>
+      <rect x="40" y="62" width="4" height="4" fill="#1e293b"/>
+      <rect x="44" y="62" width="8" height="4" fill="#2563eb"/>
+      <rect x="52" y="62" width="4" height="4" fill="#1e293b"/>
+      <rect x="60" y="62" width="4" height="4" fill="#2563eb"/>
+      <rect x="32" y="66" width="4" height="4" fill="#2563eb"/>
+      <rect x="44" y="66" width="8" height="4" fill="#fbbf24"/>
+      <rect x="60" y="66" width="4" height="4" fill="#2563eb"/>
+      <rect x="32" y="70" width="4" height="4" fill="#2563eb"/>
+      <rect x="44" y="70" width="8" height="4" fill="#fbbf24"/>
+      <rect x="60" y="70" width="4" height="4" fill="#2563eb"/>
+      <rect x="28" y="74" width="40" height="4" fill="#2563eb"/>
+    
+    <!-- LED status light -->
+    <rect x="398" y="30" width="6" height="6" fill="#2563eb" class="blink"/>
+    <!-- Metric pill -->
+    <rect x="330" y="44" width="80" height="20" fill="#dbeafe"/><rect x="330" y="44" width="80" height="1" fill="#2563eb"/><rect x="330" y="63" width="80" height="1" fill="#2563eb"/><rect x="330" y="44" width="3" height="20" fill="#2563eb"/><rect x="409" y="44" width="1" height="20" fill="#2563eb"/>
+  </g>
+  <text x="104" y="15" class="mono" font-size="8" font-weight="700" letter-spacing="1.4" fill="#f1f5f9">CART-01  //  LOADED</text>
+  <text x="94" y="50" class="mono" font-size="16" font-weight="700" letter-spacing="1.4" fill="#1e293b">NUZULNA</text>
+  <text x="94" y="68" class="mono" font-size="9.5" font-weight="700" letter-spacing="0.9" fill="#2563eb">MODULAR BACKEND PLATFORM</text>
+  <text x="371" y="57.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" letter-spacing="0.6" fill="#1d4ed8">190+ APIs</text>
+</svg>
