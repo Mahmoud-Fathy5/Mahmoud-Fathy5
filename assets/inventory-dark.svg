@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 228" width="900" height="228" role="img" aria-labelledby="inv-t-dark inv-d-dark">
+  <title id="inv-t-dark">Tech Inventory &amp; Equipment Loadout</title>
+  <desc id="inv-d-dark">Languages: TypeScript, JavaScript, Python, C++, C, SQL, VHDL. Backend &amp; Data: Node.js, NestJS, Express, REST APIs, PostgreSQL, MongoDB, Prisma, JWT. ML &amp; Systems: PyTorch, XGBoost, Scikit-learn, TFLite, Flask, FPGA / RTL. DevOps &amp; Cloud: Git, GitHub Actions, Docker, Linux, Neon, Cloudinary, Ably.</desc>
+  <defs>
+    <pattern id="inv-scan-dark" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000000" fill-opacity="0.09"/>
+    </pattern>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    @keyframes blinkDot {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.25; }
+    }
+    .blink { animation: blinkDot 1.3s steps(1, end) infinite; }
+    @keyframes pulseSlow {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .pulse { animation: pulseSlow 2.2s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .blink, .pulse { animation: none !important; opacity: 1 !important; }
+      animate, animateTransform { display: none !important; }
+    }</style>
+  <rect width="900" height="228" fill="#0d1117"/>
+  <g shape-rendering="crispEdges">
+    <rect x="14" y="14" width="876" height="206" fill="#0a0e1a"/>
+    <rect x="10" y="6" width="880" height="208" fill="#1e2438"/>
+    <rect x="10" y="6" width="880" height="3" fill="#2f3858"/>
+    <rect x="18" y="16" width="864" height="196" fill="#3b4261"/>
+    <rect x="22" y="20" width="856" height="188" fill="#4cc9f0"/>
+    <rect x="24" y="22" width="852" height="184" fill="#13182b"/>
+    <rect x="18" y="16" width="6" height="6" fill="#ffd166"/>
+    <rect x="876" y="16" width="6" height="6" fill="#ffd166"/>
+    <rect x="18" y="206" width="6" height="6" fill="#ffd166"/>
+    <rect x="876" y="206" width="6" height="6" fill="#ffd166"/>
+    <!-- Header bar -->
+    <rect x="30" y="28" width="840" height="22" fill="#0b0f1c"/>
+    <rect x="30" y="28" width="6" height="22" fill="#4cc9f0"/>
+    <rect x="788" y="36" width="6" height="6" fill="#ffd166" class="blink"/>
+    <rect x="30" y="58" width="414" height="70" fill="#0f1424"/>
+    <rect x="30" y="58" width="414" height="1" fill="#3b4261"/>
+    <rect x="30" y="127" width="414" height="1" fill="#3b4261"/>
+    <rect x="30" y="58" width="1" height="70" fill="#3b4261"/>
+    <rect x="443" y="58" width="1" height="70" fill="#3b4261"/>
+    <rect x="30" y="58" width="414" height="18" fill="#0b0f1c"/>
+    <rect x="30" y="58" width="4" height="18" fill="#4cc9f0"/>
+    <rect x="40" y="83" width="79" height="17" fill="#0d2333"/><rect x="40" y="83" width="79" height="1" fill="#4cc9f0"/><rect x="40" y="99" width="79" height="1" fill="#4cc9f0"/><rect x="40" y="83" width="2" height="17" fill="#4cc9f0"/><rect x="118" y="83" width="1" height="17" fill="#4cc9f0"/>
+    <rect x="125" y="83" width="79" height="17" fill="#0d2333"/><rect x="125" y="83" width="79" height="1" fill="#4cc9f0"/><rect x="125" y="99" width="79" height="1" fill="#4cc9f0"/><rect x="125" y="83" width="2" height="17" fill="#4cc9f0"/><rect x="203" y="83" width="1" height="17" fill="#4cc9f0"/>
+    <rect x="210" y="83" width="53" height="17" fill="#0d2333"/><rect x="210" y="83" width="53" height="1" fill="#4cc9f0"/><rect x="210" y="99" width="53" height="1" fill="#4cc9f0"/><rect x="210" y="83" width="2" height="17" fill="#4cc9f0"/><rect x="262" y="83" width="1" height="17" fill="#4cc9f0"/>
+    <rect x="269" y="83" width="42" height="17" fill="#0d2333"/><rect x="269" y="83" width="42" height="1" fill="#4cc9f0"/><rect x="269" y="99" width="42" height="1" fill="#4cc9f0"/><rect x="269" y="83" width="2" height="17" fill="#4cc9f0"/><rect x="310" y="83" width="1" height="17" fill="#4cc9f0"/>
+    <rect x="317" y="83" width="42" height="17" fill="#0d2333"/><rect x="317" y="83" width="42" height="1" fill="#4cc9f0"/><rect x="317" y="99" width="42" height="1" fill="#4cc9f0"/><rect x="317" y="83" width="2" height="17" fill="#4cc9f0"/><rect x="358" y="83" width="1" height="17" fill="#4cc9f0"/>
+    <rect x="365" y="83" width="42" height="17" fill="#0d2333"/><rect x="365" y="83" width="42" height="1" fill="#4cc9f0"/><rect x="365" y="99" width="42" height="1" fill="#4cc9f0"/><rect x="365" y="83" width="2" height="17" fill="#4cc9f0"/><rect x="406" y="83" width="1" height="17" fill="#4cc9f0"/>
+    <rect x="40" y="105" width="42" height="17" fill="#0d2333"/><rect x="40" y="105" width="42" height="1" fill="#4cc9f0"/><rect x="40" y="121" width="42" height="1" fill="#4cc9f0"/><rect x="40" y="105" width="2" height="17" fill="#4cc9f0"/><rect x="81" y="105" width="1" height="17" fill="#4cc9f0"/>
+    <rect x="456" y="58" width="414" height="70" fill="#0f1424"/>
+    <rect x="456" y="58" width="414" height="1" fill="#3b4261"/>
+    <rect x="456" y="127" width="414" height="1" fill="#3b4261"/>
+    <rect x="456" y="58" width="1" height="70" fill="#3b4261"/>
+    <rect x="869" y="58" width="1" height="70" fill="#3b4261"/>
+    <rect x="456" y="58" width="414" height="18" fill="#0b0f1c"/>
+    <rect x="456" y="58" width="4" height="18" fill="#38ef7d"/>
+    <rect x="466" y="83" width="59" height="17" fill="#0d2b1c"/><rect x="466" y="83" width="59" height="1" fill="#38ef7d"/><rect x="466" y="99" width="59" height="1" fill="#38ef7d"/><rect x="466" y="83" width="2" height="17" fill="#38ef7d"/><rect x="524" y="83" width="1" height="17" fill="#38ef7d"/>
+    <rect x="531" y="83" width="53" height="17" fill="#0d2b1c"/><rect x="531" y="83" width="53" height="1" fill="#38ef7d"/><rect x="531" y="99" width="53" height="1" fill="#38ef7d"/><rect x="531" y="83" width="2" height="17" fill="#38ef7d"/><rect x="583" y="83" width="1" height="17" fill="#38ef7d"/>
+    <rect x="590" y="83" width="59" height="17" fill="#0d2b1c"/><rect x="590" y="83" width="59" height="1" fill="#38ef7d"/><rect x="590" y="99" width="59" height="1" fill="#38ef7d"/><rect x="590" y="83" width="2" height="17" fill="#38ef7d"/><rect x="648" y="83" width="1" height="17" fill="#38ef7d"/>
+    <rect x="655" y="83" width="72" height="17" fill="#0d2b1c"/><rect x="655" y="83" width="72" height="1" fill="#38ef7d"/><rect x="655" y="99" width="72" height="1" fill="#38ef7d"/><rect x="655" y="83" width="2" height="17" fill="#38ef7d"/><rect x="726" y="83" width="1" height="17" fill="#38ef7d"/>
+    <rect x="733" y="83" width="79" height="17" fill="#0d2b1c"/><rect x="733" y="83" width="79" height="1" fill="#38ef7d"/><rect x="733" y="99" width="79" height="1" fill="#38ef7d"/><rect x="733" y="83" width="2" height="17" fill="#38ef7d"/><rect x="811" y="83" width="1" height="17" fill="#38ef7d"/>
+    <rect x="466" y="105" width="59" height="17" fill="#0d2b1c"/><rect x="466" y="105" width="59" height="1" fill="#38ef7d"/><rect x="466" y="121" width="59" height="1" fill="#38ef7d"/><rect x="466" y="105" width="2" height="17" fill="#38ef7d"/><rect x="524" y="105" width="1" height="17" fill="#38ef7d"/>
+    <rect x="531" y="105" width="53" height="17" fill="#0d2b1c"/><rect x="531" y="105" width="53" height="1" fill="#38ef7d"/><rect x="531" y="121" width="53" height="1" fill="#38ef7d"/><rect x="531" y="105" width="2" height="17" fill="#38ef7d"/><rect x="583" y="105" width="1" height="17" fill="#38ef7d"/>
+    <rect x="590" y="105" width="42" height="17" fill="#0d2b1c"/><rect x="590" y="105" width="42" height="1" fill="#38ef7d"/><rect x="590" y="121" width="42" height="1" fill="#38ef7d"/><rect x="590" y="105" width="2" height="17" fill="#38ef7d"/><rect x="631" y="105" width="1" height="17" fill="#38ef7d"/>
+    <rect x="30" y="136" width="414" height="70" fill="#0f1424"/>
+    <rect x="30" y="136" width="414" height="1" fill="#3b4261"/>
+    <rect x="30" y="205" width="414" height="1" fill="#3b4261"/>
+    <rect x="30" y="136" width="1" height="70" fill="#3b4261"/>
+    <rect x="443" y="136" width="1" height="70" fill="#3b4261"/>
+    <rect x="30" y="136" width="414" height="18" fill="#0b0f1c"/>
+    <rect x="30" y="136" width="4" height="18" fill="#ff70a6"/>
+    <rect x="40" y="161" width="59" height="17" fill="#2b1224"/><rect x="40" y="161" width="59" height="1" fill="#f72585"/><rect x="40" y="177" width="59" height="1" fill="#f72585"/><rect x="40" y="161" width="2" height="17" fill="#f72585"/><rect x="98" y="161" width="1" height="17" fill="#f72585"/>
+    <rect x="105" y="161" width="59" height="17" fill="#2b1224"/><rect x="105" y="161" width="59" height="1" fill="#f72585"/><rect x="105" y="177" width="59" height="1" fill="#f72585"/><rect x="105" y="161" width="2" height="17" fill="#f72585"/><rect x="163" y="161" width="1" height="17" fill="#f72585"/>
+    <rect x="170" y="161" width="92" height="17" fill="#2b1224"/><rect x="170" y="161" width="92" height="1" fill="#f72585"/><rect x="170" y="177" width="92" height="1" fill="#f72585"/><rect x="170" y="161" width="2" height="17" fill="#f72585"/><rect x="261" y="161" width="1" height="17" fill="#f72585"/>
+    <rect x="268" y="161" width="53" height="17" fill="#2b1224"/><rect x="268" y="161" width="53" height="1" fill="#f72585"/><rect x="268" y="177" width="53" height="1" fill="#f72585"/><rect x="268" y="161" width="2" height="17" fill="#f72585"/><rect x="320" y="161" width="1" height="17" fill="#f72585"/>
+    <rect x="327" y="161" width="46" height="17" fill="#2b1224"/><rect x="327" y="161" width="46" height="1" fill="#f72585"/><rect x="327" y="177" width="46" height="1" fill="#f72585"/><rect x="327" y="161" width="2" height="17" fill="#f72585"/><rect x="372" y="161" width="1" height="17" fill="#f72585"/>
+    <rect x="40" y="183" width="79" height="17" fill="#2b1224"/><rect x="40" y="183" width="79" height="1" fill="#f72585"/><rect x="40" y="199" width="79" height="1" fill="#f72585"/><rect x="40" y="183" width="2" height="17" fill="#f72585"/><rect x="118" y="183" width="1" height="17" fill="#f72585"/>
+    <rect x="456" y="136" width="414" height="70" fill="#0f1424"/>
+    <rect x="456" y="136" width="414" height="1" fill="#3b4261"/>
+    <rect x="456" y="205" width="414" height="1" fill="#3b4261"/>
+    <rect x="456" y="136" width="1" height="70" fill="#3b4261"/>
+    <rect x="869" y="136" width="1" height="70" fill="#3b4261"/>
+    <rect x="456" y="136" width="414" height="18" fill="#0b0f1c"/>
+    <rect x="456" y="136" width="4" height="18" fill="#ffd166"/>
+    <rect x="466" y="161" width="42" height="17" fill="#2b2110"/><rect x="466" y="161" width="42" height="1" fill="#ffd166"/><rect x="466" y="177" width="42" height="1" fill="#ffd166"/><rect x="466" y="161" width="2" height="17" fill="#ffd166"/><rect x="507" y="161" width="1" height="17" fill="#ffd166"/>
+    <rect x="514" y="161" width="105" height="17" fill="#2b2110"/><rect x="514" y="161" width="105" height="1" fill="#ffd166"/><rect x="514" y="177" width="105" height="1" fill="#ffd166"/><rect x="514" y="161" width="2" height="17" fill="#ffd166"/><rect x="618" y="161" width="1" height="17" fill="#ffd166"/>
+    <rect x="625" y="161" width="53" height="17" fill="#2b2110"/><rect x="625" y="161" width="53" height="1" fill="#ffd166"/><rect x="625" y="177" width="53" height="1" fill="#ffd166"/><rect x="625" y="161" width="2" height="17" fill="#ffd166"/><rect x="677" y="161" width="1" height="17" fill="#ffd166"/>
+    <rect x="684" y="161" width="46" height="17" fill="#2b2110"/><rect x="684" y="161" width="46" height="1" fill="#ffd166"/><rect x="684" y="177" width="46" height="1" fill="#ffd166"/><rect x="684" y="161" width="2" height="17" fill="#ffd166"/><rect x="729" y="161" width="1" height="17" fill="#ffd166"/>
+    <rect x="736" y="161" width="42" height="17" fill="#2b2110"/><rect x="736" y="161" width="42" height="1" fill="#ffd166"/><rect x="736" y="177" width="42" height="1" fill="#ffd166"/><rect x="736" y="161" width="2" height="17" fill="#ffd166"/><rect x="777" y="161" width="1" height="17" fill="#ffd166"/>
+    <rect x="466" y="183" width="79" height="17" fill="#2b2110"/><rect x="466" y="183" width="79" height="1" fill="#ffd166"/><rect x="466" y="199" width="79" height="1" fill="#ffd166"/><rect x="466" y="183" width="2" height="17" fill="#ffd166"/><rect x="544" y="183" width="1" height="17" fill="#ffd166"/>
+    <rect x="551" y="183" width="42" height="17" fill="#2b2110"/><rect x="551" y="183" width="42" height="1" fill="#ffd166"/><rect x="551" y="199" width="42" height="1" fill="#ffd166"/><rect x="551" y="183" width="2" height="17" fill="#ffd166"/><rect x="592" y="183" width="1" height="17" fill="#ffd166"/>
+  </g>
+  <text x="46" y="43" class="mono" font-size="11" font-weight="700" letter-spacing="1.8" fill="#ffd166">EQUIPMENT LOADOUT // TECH INVENTORY</text>
+  <text x="800" y="43" class="mono" font-size="9.5" font-weight="700" letter-spacing="1" fill="#e2e8f0">4 SLOTS</text>
+  <text x="42" y="70.5" class="mono" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#4cc9f0">LANGUAGES</text>
+  <text x="80" y="94.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" letter-spacing="0.6" fill="#4cc9f0">TypeScript</text>
+  <text x="165" y="94.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" letter-spacing="0.6" fill="#4cc9f0">JavaScript</text>
+  <text x="237" y="94.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" letter-spacing="0.6" fill="#4cc9f0">Python</text>
+  <text x="290" y="94.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" letter-spacing="0.6" fill="#4cc9f0">C++</text>
+  <text x="338" y="94.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" letter-spacing="0.6" fill="#4cc9f0">C</text>
+  <text x="386" y="94.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" letter-spacing="0.6" fill="#4cc9f0">SQL</text>
+  <text x="61" y="116.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" letter-spacing="0.6" fill="#4cc9f0">VHDL</text>
+  <text x="468" y="70.5" class="mono" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#38ef7d">BACKEND &amp; DATA</text>
+  <text x="496" y="94.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" letter-spacing="0.6" fill="#38ef7d">Node.js</text>
+  <text x="558" y="94.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" letter-spacing="0.6" fill="#38ef7d">NestJS</text>
+  <text x="620" y="94.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" letter-spacing="0.6" fill="#38ef7d">Express</text>
+  <text x="691" y="94.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" letter-spacing="0.6" fill="#38ef7d">REST APIs</text>
+  <text x="773" y="94.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" letter-spacing="0.6" fill="#38ef7d">PostgreSQL</text>
+  <text x="496" y="116.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" letter-spacing="0.6" fill="#38ef7d">MongoDB</text>
+  <text x="558" y="116.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" letter-spacing="0.6" fill="#38ef7d">Prisma</text>
+  <text x="611" y="116.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" letter-spacing="0.6" fill="#38ef7d">JWT</text>
+  <text x="42" y="148.5" class="mono" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#ff70a6">ML &amp; SYSTEMS</text>
+  <text x="70" y="172.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" letter-spacing="0.6" fill="#ff70a6">PyTorch</text>
+  <text x="135" y="172.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" letter-spacing="0.6" fill="#ff70a6">XGBoost</text>
+  <text x="216" y="172.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" letter-spacing="0.6" fill="#ff70a6">Scikit-learn</text>
+  <text x="295" y="172.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" letter-spacing="0.6" fill="#ff70a6">TFLite</text>
+  <text x="350" y="172.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" letter-spacing="0.6" fill="#ff70a6">Flask</text>
+  <text x="80" y="194.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" letter-spacing="0.6" fill="#ff70a6">FPGA / RTL</text>
+  <text x="468" y="148.5" class="mono" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#ffd166">DEVOPS &amp; CLOUD</text>
+  <text x="487" y="172.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" letter-spacing="0.6" fill="#ffd166">Git</text>
+  <text x="567" y="172.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" letter-spacing="0.6" fill="#ffd166">GitHub Actions</text>
+  <text x="652" y="172.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" letter-spacing="0.6" fill="#ffd166">Docker</text>
+  <text x="707" y="172.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" letter-spacing="0.6" fill="#ffd166">Linux</text>
+  <text x="757" y="172.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" letter-spacing="0.6" fill="#ffd166">Neon</text>
+  <text x="506" y="194.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" letter-spacing="0.6" fill="#ffd166">Cloudinary</text>
+  <text x="572" y="194.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" letter-spacing="0.6" fill="#ffd166">Ably</text>
+  <rect x="24" y="22" width="852" height="184" fill="url(#inv-scan-dark)" pointer-events="none"/>
+</svg>

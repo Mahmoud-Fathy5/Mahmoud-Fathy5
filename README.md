@@ -1,294 +1,209 @@
 <!-- ======================================================== -->
-<!-- 🚀 DYNAMIC ANIMATED HERO HEADER                          -->
+<!-- 16-BIT DEV CARTRIDGE — HERO TITLE SCREEN                 -->
 <!-- ======================================================== -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,19,25&height=220&section=header&text=Mahmoud%20Fathy&fontSize=52&fontAlignY=38&animation=twinkling&desc=Building%20ML%20systems%20that%20ship%20%E2%80%94%20and%20the%20secure%20backends%20they%20run%20on&descAlignY=60&descAlign=50" width="100%" alt="Header" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img src="./assets/hero-dark.svg" alt="Mahmoud Fathy — Software Engineer | Backend, Systems &amp; AI | Cairo, Egypt" width="900" />
+  </picture>
 </div>
 
+<p align="center">
+  <strong>Software Engineer</strong> focused on backend architecture, clean system boundaries, and shipping end-to-end products in TypeScript, Python, and C++.
+</p>
+
 <!-- ======================================================== -->
-<!-- ⚡ ANIMATED TYPING SVG SUBTITLE                           -->
+<!-- PLAYER STATUS / CHARACTER SHEET                          -->
 <!-- ======================================================== -->
 
 <div align="center">
-  <a href="https://github.com/Mahmoud-Fathy5">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=620&height=50&lines=Computer+Engineering+%40+Cairo+University+%F0%9F%8E%93;Applied+Machine+Learning+%26+Computer+Vision+%F0%9F%A7%A0;Scalable+Backend+Systems+%26+Cloud+APIs+%F0%9F%9B%A0%EF%B8%8F;Discrete+Simulation+%26+Systems+Engineering+%E2%9A%99%EF%B8%8F;Deepfake+Detection+%26+GramNet+v3+Researcher+%F0%9F%94%8D" alt="Typing SVG" />
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/player-card-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/player-card-light.svg" />
+    <img src="./assets/player-card-dark.svg" alt="Character Sheet: Mahmoud Fathy Ali — Software Engineer (Backend, Systems &amp; Applied AI), B.Sc. Computer Engineering at Cairo University. Guilds: IEEE EMBS CUSB Web Dev Vice Head, Cairo University Racing Team SWE Member. Awards: 1st TCCD Research Day 2026, 4th IEEE ESPC 2026, Top 30/300+ ECPC 2026." width="900" />
+  </picture>
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img src="./assets/divider-dark.svg" alt="" width="900" />
+  </picture>
 </div>
 
 <!-- ======================================================== -->
-<!-- 🏷️ QUICK BADGES & PROFILE VIEWS                          -->
+<!-- FLAGSHIP BUILDS — 4 CARTRIDGES                           -->
 <!-- ======================================================== -->
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Cairo_University-Faculty_of_Engineering-1f2937?style=for-the-badge&logo=googlescholar&logoColor=38bdf8" alt="Cairo University" />
-  <img src="https://img.shields.io/badge/Focus-AI%2FML_%26_Backend_Systems-1f2937?style=for-the-badge&logo=codefactor&logoColor=a855f7" alt="Focus" />
-  <img src="https://img.shields.io/badge/Status-Building_%26_Deploying-1f2937?style=for-the-badge&logo=target&logoColor=10b981" alt="Status" />
-  <img src="https://komarev.com/ghpvc/?username=Mahmoud-Fathy5&color=00f2fe&style=for-the-badge&label=VIEWS" alt="Profile Views" />
-</p>
-
-<p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="Divider" />
-</p>
-
-<!-- ======================================================== -->
-<!-- 💡 ABOUT ME SECTION                                      -->
-<!-- ======================================================== -->
-
-### 🚀 About Me
-
-```yaml
-identity: Mahmoud Fathy Ali
-origin: Cairo, Egypt 🇪🇬
-education: Computer Engineering @ Cairo University
-focus_areas:
-  - Applied Machine Learning: Signal/data processing ➔ Custom architectures ➔ Production deployment
-  - Systems & Backend: Scalable MVC/REST APIs, RBAC, low-level data structures, secure dual-token auth
-contact: ma7moud200600@gmail.com
-```
-
-- 🎓 **Computer Engineering Student** at **Cairo University**, bridging theoretical rigor with production systems.
-- 🧠 **Applied Machine Learning**: Designing end-to-end ML pipelines — spatial-frequency feature engineering, custom PyTorch architectures (GramNet v3), and on-device inference optimization.
-- 🛠️ **Systems & Backend Engineering**: High-throughput Node.js/Express and C++ systems with strict pointer-based memory safety, ACID transactions, and robust security practices.
-
-<br>
-
-<p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="Divider" />
-</p>
-
-<!-- ======================================================== -->
-<!-- 🛠️ TECH STACK SECTION                                    -->
-<!-- ======================================================== -->
-
-### 🛠️ Tech Stack & Tools
+### Flagship Cartridges
 
 <table align="center" width="100%">
-  <!-- Core Languages -->
-  <tr>
-    <td width="26%" valign="middle"><b>Core Languages</b></td>
-    <td>
-      <a href="https://isocpp.org/" target="_blank"><img src="https://skillicons.dev/icons?i=cpp&theme=dark" width="44" height="44" alt="C++" /></a>
-      <a href="https://en.cppreference.com/w/c" target="_blank"><img src="https://skillicons.dev/icons?i=c&theme=dark" width="44" height="44" alt="C" /></a>
-      <a href="https://www.python.org/" target="_blank"><img src="https://skillicons.dev/icons?i=python&theme=dark" width="44" height="44" alt="Python" /></a>
-      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="44" height="44" alt="JavaScript" /></a>
-    </td>
-  </tr>
-
-  <!-- Machine Learning & AI -->
-  <tr>
-    <td width="26%" valign="middle"><b>Machine Learning & AI</b></td>
-    <td>
-      <a href="https://pytorch.org/" target="_blank"><img src="https://skillicons.dev/icons?i=pytorch&theme=dark" width="44" height="44" alt="PyTorch" /></a>
-      <a href="https://www.tensorflow.org/" target="_blank"><img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" width="44" height="44" alt="TensorFlow" /></a>
-      <a href="https://scikit-learn.org/" target="_blank"><img src="https://skillicons.dev/icons?i=sklearn&theme=dark" width="44" height="44" alt="Scikit-Learn" /></a>
-      <br>
-      <a href="https://huggingface.co/" target="_blank"><img src="https://img.shields.io/badge/Hugging_Face-Spaces_%26_Models-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
-      <a href="https://xgboost.readthedocs.io/" target="_blank"><img src="https://img.shields.io/badge/XGBoost-Ensemble_Learning-185886?style=flat-square&logo=scikitlearn&logoColor=white" alt="XGBoost" /></a>
-      <a href="https://www.tensorflow.org/lite" target="_blank"><img src="https://img.shields.io/badge/TensorFlow_Lite-On--Device_Inference-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TFLite" /></a>
-    </td>
-  </tr>
-
-  <!-- Backend & Databases -->
-  <tr>
-    <td width="26%" valign="middle"><b>Backend & Databases</b></td>
-    <td>
-      <a href="https://nodejs.org/" target="_blank"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="44" height="44" alt="Node.js" /></a>
-      <a href="https://expressjs.com/" target="_blank"><img src="https://skillicons.dev/icons?i=express&theme=dark" width="44" height="44" alt="Express.js" /></a>
-      <a href="https://www.postgresql.org/" target="_blank"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="44" height="44" alt="PostgreSQL" /></a>
-      <a href="https://www.prisma.io/" target="_blank"><img src="https://skillicons.dev/icons?i=prisma&theme=dark" width="44" height="44" alt="Prisma" /></a>
-      <br>
-      <a href="https://jwt.io/" target="_blank"><img src="https://img.shields.io/badge/JWT-Dual--Token_Auth-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" /></a>
-      <a href="https://flask.palletsprojects.com/" target="_blank"><img src="https://img.shields.io/badge/Flask-Web_Framework-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" /></a>
-      <img src="https://img.shields.io/badge/REST_APIs-Clean_MVC_Architecture-0284c7?style=flat-square&logo=fastapi&logoColor=white" alt="REST" />
-    </td>
-  </tr>
-
-  <!-- DevOps & Tools -->
-  <tr>
-    <td width="26%" valign="middle"><b>DevOps & Workflow</b></td>
-    <td>
-      <a href="https://www.docker.com/" target="_blank"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="44" height="44" alt="Docker" /></a>
-      <a href="https://www.kernel.org/" target="_blank"><img src="https://skillicons.dev/icons?i=linux&theme=dark" width="44" height="44" alt="Linux" /></a>
-      <a href="https://git-scm.com/" target="_blank"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="44" height="44" alt="Git" /></a>
-      <a href="https://github.com/" target="_blank"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="44" height="44" alt="GitHub" /></a>
-      <a href="https://www.postman.com/" target="_blank"><img src="https://skillicons.dev/icons?i=postman&theme=dark" width="44" height="44" alt="Postman" /></a>
-      <a href="https://code.visualstudio.com/" target="_blank"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="44" height="44" alt="VS Code" /></a>
-    </td>
-  </tr>
-</table>
-
-<br>
-
-<p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="Divider" />
-</p>
-
-<!-- ======================================================== -->
-<!-- 🧩 FEATURED PROJECTS SHOWCASE                            -->
-<!-- ======================================================== -->
-
-### ⭐ Featured Engineering Projects
-
-<table>
-  <!-- Project 1: Tracera -->
   <tr>
     <td width="50%" valign="top">
-      <h3>🔍 <a href="https://github.com/Mahmoud-Fathy5/Tracera">Tracera — Deepfake Detection System</a></h3>
-      <p>Forensic-grade image analysis platform powered by a custom architecture (<b>GramNet v3</b>), distinguishing authentic photos from GAN & Diffusion syntheses via spatial Gram matrix correlation and eigenvalue spectral profiling.</p>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/cart-nuzulna-dark.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/cart-nuzulna-light.svg" />
+        <img src="./assets/cart-nuzulna-dark.svg" alt="CART-01: Nuzulna — Modular Backend Platform (190+ APIs)" width="430" />
+      </picture>
+      <p><b>Apartment Rental Platform</b> <em>(team project)</em> — backend architecture spanning <b>190+ API endpoints across 7 modules</b> with role-based permissions for tenants, landlords, moderators, staff, and admins.</p>
       <ul>
-        <li>🎯 <b>Performance</b>: Achieved <b>95.1% AUC / 88.6% accuracy</b> on test data</li>
-        <li>🚢 <b>Deployment</b>: Dockerized Flask API on Hugging Face Spaces + Web Dashboard + Chrome Extension</li>
-        <li>📝 <b>Research</b>: Undergraduate paper investigating spatial-frequency anomaly signatures</li>
+        <li>Built the <b>properties, rentals, and reviews</b> modules inside strict public-interface boundaries enforced by automated architecture tests.</li>
+        <li>Configured PR merge gates (typecheck, lint, format, unit &amp; e2e tests, production build) and integrated <b>Neon PostgreSQL</b>, <b>Cloudinary</b>, and <b>Ably</b>.</li>
       </ul>
+      <p><code>NestJS</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Neon</code> <code>Ably</code></p>
       <p>
-        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-        <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-        <img src="https://img.shields.io/badge/Hugging_Face-Spaces-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+        <a href="https://nuzulna.vercel.app/"><b>Live App</b></a> ·
+        <a href="https://nuzulna-backend.vercel.app/api/v1/health"><b>Live API</b></a> ·
+        <a href="https://muhmd95.github.io/nuzulna-backend/"><b>Architecture Explorer</b></a>
       </p>
     </td>
-    <!-- Project 2: Voxa -->
     <td width="50%" valign="top">
-      <h3>🗣️ <a href="https://github.com/Jasminex6/Project_Voxa">Voxa — Vocal-Intent Translator</a></h3>
-      <p>Offline assistive intelligence system translating unique vocalizations of non-speaking autistic individuals into natural Egyptian Arabic speech in real time.</p>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/cart-tracera-dark.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/cart-tracera-light.svg" />
+        <img src="./assets/cart-tracera-dark.svg" alt="CART-02: Tracera — AI Image Forensics API (0.951 AUC)" width="430" />
+      </picture>
+      <p><b>AI-Generated Image Detector</b> <em>(team project)</em> — classifies real photos vs. GAN and Diffusion syntheses with <b>88.6% accuracy and 0.951 AUC</b> on unseen images.</p>
       <ul>
-        <li>⚡ <b>Low Latency</b>: Sub-<b>30ms inference</b> pipeline operating completely on-device without internet</li>
-        <li>🔬 <b>ML & Signal Pipeline</b>: MFCC acoustic fingerprinting + Dynamic Time Warping (DTW) alignment</li>
-        <li>🏅 <b>Recognition</b>: Presented at the <b>CU AI Nexus Hackathon 2026</b></li>
+        <li>Designed and ran the case studies extracting statistical results from the research methodology.</li>
+        <li>Built the hardened <b>Flask</b> API (rate limiting, upload validation, security headers), containerized on <b>Hugging Face Spaces</b>, plus a Chrome extension.</li>
       </ul>
+      <p><code>Python</code> <code>PyTorch</code> <code>XGBoost</code> <code>Flask</code> <code>Docker</code></p>
       <p>
-        <img src="https://img.shields.io/badge/Machine_Learning-Applied_AI-EE4C2C?style=flat-square" />
-        <img src="https://img.shields.io/badge/Signal_Processing-MFCC_%26_DTW-00599C?style=flat-square" />
-        <img src="https://img.shields.io/badge/TensorFlow_Lite-On--Device_Inference-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
+        <a href="https://ma7moud05-tracera.hf.space/"><b>Live Demo</b></a> ·
+        <a href="https://github.com/Mahmoud-Fathy5/Tracera"><b>GitHub</b></a>
       </p>
     </td>
   </tr>
-
-  <!-- Project 3: eCommerce API -->
   <tr>
     <td width="50%" valign="top">
-      <h3>🛒 <a href="https://github.com/Mahmoud-Fathy5/eCommerce-API">eCommerce Backend API</a></h3>
-      <p>Robust enterprise-style REST API designed for high consistency, security, and scalability under high concurrency.</p>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/cart-voxa-dark.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/cart-voxa-light.svg" />
+        <img src="./assets/cart-voxa-dark.svg" alt="CART-03: Voxa — Offline Edge AI Android (under 30ms)" width="430" />
+      </picture>
+      <p><b>Assistive Speech Translator</b> <em>(team project)</em> — offline Android app turning the vocalizations of non-speaking autistic children into natural <b>Egyptian Arabic speech</b>.</p>
       <ul>
-        <li>🔐 <b>Security</b>: Dual-token JWT (httpOnly cookies, CSRF protection) & granular RBAC</li>
-        <li>💳 <b>Integrity</b>: Atomic checkout pipeline using Prisma database transactions</li>
-        <li>🏛️ <b>Architecture</b>: Strictly decoupled MVC structure with modular route handlers</li>
+        <li>Owned the <b>on-device recognition model</b> matching each child's sounds fully offline in <b>under 30 ms</b>.</li>
+        <li>Presented at <b>CU AI Nexus Hackathon 2026</b> (Healthcare &amp; Inclusive AI).</li>
       </ul>
+      <p><code>Machine Learning</code> <code>Android</code> <code>Edge Inference</code> <code>TFLite</code></p>
       <p>
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
-        <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+        <a href="https://github.com/Jasminex6/Project_Voxa"><b>GitHub</b></a> ·
+        <a href="https://voxa-web-pi.vercel.app/en"><b>Web Platform</b></a>
       </p>
     </td>
-    <!-- Project 4: Restaurant Logistics Simulator -->
     <td width="50%" valign="top">
-      <h3>🍽️ <a href="https://github.com/Mahmoud-Fathy5/RestaurantManagement">Restaurant Logistics Simulator</a></h3>
-      <p>Discrete-event simulation engine in C++17 modeling multi-stage customer lifecycle events and order fulfillment logistics.</p>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/cart-risc-dark.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/cart-risc-light.svg" />
+        <img src="./assets/cart-risc-dark.svg" alt="CART-04: Pipelined RISC Processor — 6-Stage VHDL on Cyclone V (554 ALMs)" width="430" />
+      </picture>
+      <p><b>32-Bit 6-Stage Pipelined Von-Neumann RISC CPU</b> in <b>VHDL</b> synthesized for Intel <b>Cyclone V</b> FPGA (<b>554 ALMs / 2%</b>, 29-instruction ISA, unified <code>4096×32</code> M10K RAM).</p>
       <ul>
-        <li>⚙️ <b>Low-Level Purity</b>: Built with custom generic data structures (Stack, Queue, Priority Queue) — zero STL</li>
-        <li>🧠 <b>Systems Design</b>: Deterministic event scheduler, manual pointer lifecycle and memory safety</li>
-        <li>📊 <b>Scale</b>: Simulates 500+ concurrent customer and kitchen events seamlessly</li>
+        <li>Full EX1 forwarding, 3-stage Load-Use hazard detection, micro-op <code>SWAP</code> expansion, <code>INT-as-CALL</code> interrupts, and deterministic reset/halt FSMs.</li>
+        <li>Includes a two-pass Python assembler, adversarial VHDL testbenches, and a <b>GHDL + Yosys</b> interactive RTL explorer.</li>
       </ul>
+      <p><code>VHDL</code> <code>Cyclone V FPGA</code> <code>Python</code> <code>GHDL</code> <code>Yosys</code></p>
       <p>
-        <img src="https://img.shields.io/badge/C%2B%2B17-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />
-        <img src="https://img.shields.io/badge/Custom_DSA-Zero_STL-111827?style=flat-square" />
-        <img src="https://img.shields.io/badge/Memory_Management-Pointer_Strict-059669?style=flat-square" />
-      </p>
-    </td>
-  </tr>
-
-  <!-- Project 5: Visual Flowchart IDE -->
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>📊 <a href="https://github.com/Mahmoud-Fathy5/phase_2_PT">Visual Flowchart IDE & C++ Code Generator</a></h3>
-      <p>Desktop graphical IDE allowing users to design algorithms via flowchart nodes, validate logic graphs, debug step-by-step, and synthesize native compilable C++ code — including reconstructing cyclic control-flow graphs into structured <code>while</code> loops.</p>
-      <p>
-        <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />
-        <img src="https://img.shields.io/badge/Win32_GUI-0078D4?style=flat-square&logo=windows&logoColor=white" />
-        <img src="https://img.shields.io/badge/Architecture-Command_%26_Mediator-purple?style=flat-square" />
-        <img src="https://img.shields.io/badge/Compiler-AST_Code_Generation-orange?style=flat-square" />
+        <a href="https://mahmoud-fathy5.github.io/PipelinedProcessor/"><b>Interactive RTL Explorer</b></a> ·
+        <a href="https://github.com/Mahmoud-Fathy5/PipelinedProcessor"><b>GitHub</b></a>
       </p>
     </td>
   </tr>
 </table>
 
-<br>
-
-<p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="Divider" />
-</p>
-
-<!-- ======================================================== -->
-<!-- 📈 DYNAMIC GITHUB ANALYTICS & STATS                      -->
-<!-- ======================================================== -->
-
-### 📊 Live GitHub Analytics
-
-<p align="center">
-  <a href="https://github.com/Mahmoud-Fathy5">
-    <img src="https://github-readme-stats-fast.vercel.app/api?username=Mahmoud-Fathy5&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10&count_private=true" width="48.5%" alt="Mahmoud's GitHub Stats" />
-  </a>
-  <a href="https://github.com/Mahmoud-Fathy5">
-    <img src="https://streak-stats.demolab.com/?user=Mahmoud-Fathy5&theme=tokyonight&hide_border=true&border_radius=10" width="49.5%" alt="GitHub Streak Stats" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Mahmoud-Fathy5">
-    <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Mahmoud-Fathy5&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" width="50%" alt="Top Languages" />
-  </a>
-</p>
-
-<br>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img src="./assets/divider-dark.svg" alt="" width="900" />
+  </picture>
+</div>
 
 <!-- ======================================================== -->
-<!-- 🐍 CONTRIBUTION SNAKE GAME                               -->
-<!-- ======================================================== -->
-
-### 🟩 Contributions
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Snake Game" />
-</p>
-
-<br>
-
-<p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="Divider" />
-</p>
-
-<!-- ======================================================== -->
-<!-- 🌐 CONNECT WITH ME & SOCIALS                             -->
-<!-- ======================================================== -->
-
-### 🌐 Let's Connect
-
-<p align="center">
-  <a href="mailto:ma7moud200600@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/mahmoud-fathy-77ba13369/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/Mahmoud-Fathy5" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
-
-<br>
-
-<!-- ======================================================== -->
-<!-- 🌊 FOOTER CAPSULE                                        -->
+<!-- EQUIPMENT LOADOUT / TECH INVENTORY                       -->
 <!-- ======================================================== -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,19,25&height=130&section=footer" width="100%" alt="Footer" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/inventory-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/inventory-light.svg" />
+    <img src="./assets/inventory-dark.svg" alt="Tech Inventory — Languages: TypeScript, JavaScript, Python, C++, C, SQL, VHDL. Backend &amp; Data: Node.js, NestJS, Express, REST APIs, PostgreSQL, MongoDB, Prisma, JWT. ML &amp; Systems: PyTorch, XGBoost, Scikit-learn, TFLite, Flask, FPGA / RTL. DevOps &amp; Cloud: Git, GitHub Actions, Docker, Linux, Neon, Cloudinary, Ably." width="900" />
+  </picture>
 </div>
 
-<p align="center">
-  <i>Crafted with passion in Cairo, Egypt 🇪🇬</i>
-</p>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img src="./assets/divider-dark.svg" alt="" width="900" />
+  </picture>
+</div>
+
+<!-- ======================================================== -->
+<!-- HIGH SCORES & GUILDS                                     -->
+<!-- ======================================================== -->
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/trophies-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/trophies-light.svg" />
+    <img src="./assets/trophies-dark.svg" alt="High Scores 2026: 1st Place TCCD Research Day 2026; 4th Place IEEE Egyptian Student Paper Contest (ESPC) 2026; Top 30 of 300+ teams at Egyptian Collegiate Programming Contest (ECPC) 2026. Guilds: Web Development Vice Head at IEEE EMBS CUSB; Software Development Member at Cairo University Racing Team." width="900" />
+  </picture>
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img src="./assets/divider-dark.svg" alt="" width="900" />
+  </picture>
+</div>
+
+<!-- ======================================================== -->
+<!-- CONNECT / INSERT COIN BAR                                -->
+<!-- ======================================================== -->
+
+<div align="center">
+  <a href="mailto:ma7moud200600@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg" />
+      <img src="./assets/btn-email-dark.svg" alt="Email Mahmoud Fathy" width="168" />
+    </picture>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/mahmoud-fathy-77ba13369/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg" />
+      <img src="./assets/btn-linkedin-dark.svg" alt="LinkedIn — Mahmoud Fathy" width="168" />
+    </picture>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/Mahmoud-Fathy5">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-github-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-github-light.svg" />
+      <img src="./assets/btn-github-dark.svg" alt="GitHub — Mahmoud-Fathy5" width="168" />
+    </picture>
+  </a>
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+    <img src="./assets/footer-dark.svg" alt="Press F5 to keep building — Cairo, Egypt" width="900" />
+  </picture>
+</div>
+
+<!--
+  Profile owner: Mahmoud Fathy Ali (@Mahmoud-Fathy5)
+  Last reviewed: 2026-12-30
+  Review triggers: new flagship project, internship/role change, major competition award, broken live demo URL
+-->
