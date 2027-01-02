@@ -64,9 +64,9 @@
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="./assets/cart-tracera-dark.svg" />
         <source media="(prefers-color-scheme: light)" srcset="./assets/cart-tracera-light.svg" />
-        <img src="./assets/cart-tracera-dark.svg" alt="CART-02: Tracera — AI Image Forensics API (0.951 AUC)" width="430" />
+        <img src="./assets/cart-tracera-dark.svg" alt="CART-02: Tracera — Research Paper &amp; AI Image Forensics (0.951 AUC)" width="430" />
       </picture>
-      <p><b>AI-Generated Image Detector</b> <em>(team project)</em> — classifies real photos vs. GAN and Diffusion syntheses with <b>88.6% accuracy and 0.951 AUC</b> on unseen images.</p>
+      <p><b>Research Paper &amp; AI-Generated Image Detector</b> <em>(team project)</em> — GramNet v3 classifier distinguishing real photos from GAN and Diffusion syntheses with <b>88.6% accuracy and 0.951 AUC</b> on unseen images.</p>
       <ul>
         <li>Designed and ran the case studies extracting statistical results from the research methodology.</li>
         <li>Built the hardened <b>Flask</b> API (rate limiting, upload validation, security headers), containerized on <b>Hugging Face Spaces</b>, plus a Chrome extension.</li>
@@ -132,7 +132,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/inventory-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/inventory-light.svg" />
-    <img src="./assets/inventory-dark.svg" alt="Tech Inventory — Languages: TypeScript, JavaScript, Python, C++, C, SQL, VHDL. Backend &amp; Data: Node.js, NestJS, Express, REST APIs, PostgreSQL, MongoDB, Prisma, JWT. ML &amp; Systems: PyTorch, XGBoost, Scikit-learn, TFLite, Flask, FPGA / RTL. DevOps &amp; Cloud: Git, GitHub Actions, Docker, Linux, Neon, Cloudinary, Ably." width="900" />
+    <img src="./assets/inventory-dark.svg" alt="Equipped Loadout (RPG Action Hotbar) — Languages: TypeScript, JavaScript, Python, C++, C, SQL, VHDL. Backend &amp; Data: Node.js, NestJS, Express, REST APIs, PostgreSQL, MongoDB, Prisma, JWT. ML &amp; Systems: PyTorch, XGBoost, Scikit-learn, TFLite, Flask, FPGA / RTL. DevOps &amp; Cloud: Git, GitHub Actions, Docker, Linux, Neon, Cloudinary, Ably." width="900" />
   </picture>
 </div>
 
