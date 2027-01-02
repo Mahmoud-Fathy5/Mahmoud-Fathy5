@@ -13,6 +13,7 @@ import json
 import os
 import re
 import urllib.error
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -21,6 +22,7 @@ from xml.sax.saxutils import escape as xml_escape
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ASSETS_DIR = os.path.join(ROOT_DIR, "assets")
 GITHUB_USER = os.environ.get("GITHUB_USER", "Mahmoud-Fathy5").strip() or "Mahmoud-Fathy5"
+PROFILE_TOKEN = os.environ.get("PROFILE_TOKEN", "").strip()
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN", "").strip()
 
 FONT_5X7 = {
@@ -160,12 +162,17 @@ DEFAULT_HEATMAP = [
 ]
 
 
-def _clean_msg(msg: str, max_len: int = 27) -> str:
+def _clean_msg(msg: str, max_len: int = 34) -> str:
     first = msg.splitlines()[0].strip() if msg else "update"
     first = re.sub(r"\s+", " ", first)
     if len(first) > max_len:
         first = first[: max_len - 1].rstrip() + "…"
     return first
+
+
+def _is_merge_commit(msg: str) -> bool:
+    first = (msg.splitlines()[0] if msg else "").strip().lower()
+    return first.startswith("merge pull request") or first.startswith("merge branch")
 
 
 def _is_bot_commit(msg: str, author: str = "") -> bool:
@@ -178,32 +185,54 @@ def _is_bot_commit(msg: str, author: str = "") -> bool:
     )
 
 
-def _http_json(url: str, data: dict | None = None) -> dict | list | None:
+def _http_text(url: str) -> str | None:
+    headers = {"User-Agent": "Mozilla/5.0"}
+    req = urllib.request.Request(url, headers=headers, method="GET")
+    try:
+        with urllib.request.urlopen(req, timeout=12) as resp:
+            return resp.read().decode("utf-8", errors="replace")
+    except (urllib.error.URLError, TimeoutError, ValueError) as exc:
+        print(f"WARN: Text request failed for {url}: {exc}")
+        return None
+
+
+def _http_json(url: str, data: dict | None = None, token: str = "") -> dict | list | None:
     headers = {
         "User-Agent": "Mahmoud-Fathy5-Hero-Updater",
         "Accept": "application/vnd.github+json",
     }
-    if GITHUB_TOKEN:
-        headers["Authorization"] = f"Bearer {GITHUB_TOKEN}"
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
     body = json.dumps(data).encode("utf-8") if data is not None else None
-    req = urllib.request.Request(url, data=body, headers=headers, method="POST" if body else "GET")
+    method = "POST" if body else "GET"
+    req = urllib.request.Request(url, data=body, headers=headers, method=method)
     try:
         with urllib.request.urlopen(req, timeout=12) as resp:
             return json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as exc:
+        if token and method == "GET" and exc.code in (401, 403):
+            print(f"WARN: Auth HTTP {exc.code} for {url}; retrying without Authorization")
+            return _http_json(url, data=None, token="")
+        print(f"WARN: Request failed for {url}: {exc}")
+        return None
     except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, ValueError) as exc:
         print(f"WARN: Request failed for {url}: {exc}")
         return None
 
 
-def fetch_github_activity() -> tuple[list[list[int]], list[tuple[str, str]], str, str]:
-    """Return (3x13 heatmap matrix, up to 3 (sha7, msg) commits, badge_title, badge_sub)."""
+def fetch_github_activity() -> tuple[list[list[int]], list[tuple[str, str]], str, str, str]:
+    """Return (3x13 heatmap matrix, up to 3 (sha7, msg) commits, badge_title, badge_sub, badge_meta)."""
     heatmap = [row[:] for row in DEFAULT_HEATMAP]
     commits: list[tuple[str, str]] = []
     badge_title = "LIVE FEED"
     badge_sub = "ACTIVE"
+    badge_meta = "CI: PASS"
+    heatmap_loaded = False
+    quoted_user = urllib.parse.quote(GITHUB_USER)
+    api_token = PROFILE_TOKEN or GITHUB_TOKEN
 
-    # 1) GraphQL (richest: real contribution calendar + latest merged PR + recent repo commits)
-    if GITHUB_TOKEN:
+    # 1) Optional GraphQL path (only when PROFILE_TOKEN is provided; includes private/collab data)
+    if PROFILE_TOKEN:
         gql = {
             "query": """
             query($login: String!) {
@@ -226,7 +255,7 @@ def fetch_github_activity() -> tuple[list[list[int]], list[tuple[str, str]], str
                     repository { name }
                   }
                 }
-                repositories(first: 10, ownerAffiliations: OWNER, isFork: false, orderBy: {field: PUSHED_AT, direction: DESC}) {
+                repositories(first: 10, ownerAffiliations: [OWNER, COLLABORATOR], isFork: false, orderBy: {field: PUSHED_AT, direction: DESC}) {
                   nodes {
                     name
                     defaultBranchRef {
@@ -250,7 +279,7 @@ def fetch_github_activity() -> tuple[list[list[int]], list[tuple[str, str]], str
             """,
             "variables": {"login": GITHUB_USER},
         }
-        res = _http_json("https://api.github.com/graphql", data=gql)
+        res = _http_json("https://api.github.com/graphql", data=gql, token=PROFILE_TOKEN)
         user_data = (res or {}).get("data", {}).get("user") if isinstance(res, dict) else None
         if user_data:
             cal = user_data.get("contributionsCollection", {}).get("contributionCalendar", {})
@@ -269,15 +298,17 @@ def fetch_github_activity() -> tuple[list[list[int]], list[tuple[str, str]], str
                     [levels[r + c * 3] for c in range(13)]
                     for r in range(3)
                 ]
+                heatmap_loaded = True
+            total = cal.get("totalContributions")
+            if isinstance(total, int):
+                badge_meta = f"{total:,} CONTRIBS"
             prs = (user_data.get("pullRequests") or {}).get("nodes") or []
             if prs:
                 badge_title = f"PR #{prs[0]['number']}"
                 badge_sub = "MERGED ✓"
-            elif cal.get("totalContributions") is not None:
-                badge_title = f"{cal['totalContributions']}"
-                badge_sub = "CONTRIBS"
 
-            candidates: list[tuple[str, str, str]] = []
+            non_merge: list[tuple[str, str, str]] = []
+            merge_fallback: list[tuple[str, str, str]] = []
             for repo in (user_data.get("repositories") or {}).get("nodes") or []:
                 ref = repo.get("defaultBranchRef") or {}
                 hist = ((ref.get("target") or {}).get("history") or {}).get("nodes") or []
@@ -286,55 +317,91 @@ def fetch_github_activity() -> tuple[list[list[int]], list[tuple[str, str]], str
                     auth = (c.get("author") or {}).get("name", "")
                     if _is_bot_commit(msg, auth):
                         continue
-                    candidates.append((c.get("committedDate", ""), c.get("abbreviatedOid", "")[:7], _clean_msg(msg)))
-            candidates.sort(key=lambda x: x[0], reverse=True)
+                    entry = (c.get("committedDate", ""), c.get("abbreviatedOid", "")[:7], _clean_msg(msg))
+                    if _is_merge_commit(msg):
+                        merge_fallback.append(entry)
+                    else:
+                        non_merge.append(entry)
+            non_merge.sort(key=lambda x: x[0], reverse=True)
+            merge_fallback.sort(key=lambda x: x[0], reverse=True)
             seen = set()
-            for _, sha, msg in candidates:
+            for _, sha, msg in non_merge + merge_fallback:
                 if sha and sha not in seen:
                     seen.add(sha)
                     commits.append((sha, msg))
                 if len(commits) >= 3:
                     break
 
-    # 2) REST public events fallback for commits (and heatmap density if GraphQL wasn't available)
-    if len(commits) < 3:
-        events = _http_json(f"https://api.github.com/users/{GITHUB_USER}/events/public?per_page=30")
-        if isinstance(events, list):
-            seen = {s for s, _ in commits}
-            day_counts: dict[str, int] = {}
-            for ev in events:
-                dt = (ev.get("created_at") or "")[:10]
-                if dt:
-                    day_counts[dt] = day_counts.get(dt, 0) + 1
-                if ev.get("type") == "PushEvent":
-                    payload = ev.get("payload") or {}
-                    for c in reversed(payload.get("commits") or []):
-                        sha = (c.get("sha") or "")[:7]
-                        msg = c.get("message") or ""
-                        auth = (c.get("author") or {}).get("name") or ""
-                        if _is_bot_commit(msg, auth) or not sha or sha in seen:
-                            continue
-                        seen.add(sha)
-                        commits.append((sha, _clean_msg(msg)))
-                        if len(commits) >= 3:
-                            break
-                if len(commits) >= 3:
-                    break
-            if not GITHUB_TOKEN and day_counts:
-                today = datetime.now(timezone.utc).date()
-                levels = []
-                for offset in range(38, -1, -1):
-                    d_str = (today - timedelta(days=offset)).isoformat()
-                    cnt = day_counts.get(d_str, 0)
-                    levels.append(0 if cnt == 0 else (1 if cnt == 1 else (2 if cnt <= 3 else (3 if cnt <= 6 else 4))))
+    # 2) Public Contributions Calendar HTML (exact 39-day heatmap + yearly count, zero PAT required)
+    if not heatmap_loaded:
+        html = _http_text(f"https://github.com/users/{quoted_user}/contributions")
+        if html:
+            cells = re.findall(r'data-date="(\d{4}-\d{2}-\d{2})"[^>]*?data-level="(\d)"', html)
+            if not cells:
+                raw_cells = re.findall(r'data-level="(\d)"[^>]*?data-date="(\d{4}-\d{2}-\d{2})"', html)
+                cells = [(d, l) for l, d in raw_cells]
+            if len(cells) >= 39:
+                cells.sort(key=lambda x: x[0])
+                tail = cells[-39:]
+                levels = [max(0, min(4, int(lvl))) for _, lvl in tail]
                 heatmap = [
                     [levels[r + c * 3] for c in range(13)]
                     for r in range(3)
                 ]
+                heatmap_loaded = True
+            m_total = re.search(r"([\d,]+)\s+contributions?\s+in\s+the\s+last\s+year", html, re.I)
+            if m_total:
+                badge_meta = f"{m_total.group(1)} CONTRIBS"
 
-    # 3) REST latest repo commits fallback if PushEvent payloads were empty
+    # 3) Public Merged PR Search (latest merged PR across owned + collaborator repos)
+    if badge_title == "LIVE FEED":
+        pr_res = _http_json(
+            f"https://api.github.com/search/issues?q=author:{quoted_user}+type:pr+is:merged&sort=updated&order=desc&per_page=5",
+            token=api_token,
+        )
+        items = (pr_res or {}).get("items") if isinstance(pr_res, dict) else None
+        if isinstance(items, list) and items:
+            items.sort(key=lambda it: it.get("closed_at") or it.get("updated_at") or "", reverse=True)
+            top_pr = items[0]
+            if top_pr.get("number") is not None:
+                badge_title = f"PR #{top_pr['number']}"
+                badge_sub = "MERGED ✓"
+
+    # 4) Public Commits Search across owned + collaborator repos (prefers non-merge commits)
     if len(commits) < 3:
-        repos = _http_json(f"https://api.github.com/users/{GITHUB_USER}/repos?sort=pushed&per_page=6")
+        c_res = _http_json(
+            f"https://api.github.com/search/commits?q=author:{quoted_user}&sort=author-date&order=desc&per_page=15",
+            token=api_token,
+        )
+        items = (c_res or {}).get("items") if isinstance(c_res, dict) else None
+        if isinstance(items, list):
+            seen = {s for s, _ in commits}
+            non_merge_c: list[tuple[str, str]] = []
+            merge_c: list[tuple[str, str]] = []
+            for item in items:
+                sha = (item.get("sha") or "")[:7]
+                cm = item.get("commit") or {}
+                msg = cm.get("message") or ""
+                auth = (item.get("author") or {}).get("login") or (cm.get("author") or {}).get("name") or ""
+                if _is_bot_commit(msg, auth) or not sha or sha in seen:
+                    continue
+                if _is_merge_commit(msg):
+                    merge_c.append((sha, _clean_msg(msg)))
+                else:
+                    non_merge_c.append((sha, _clean_msg(msg)))
+            for sha, msg in non_merge_c + merge_c:
+                if sha not in seen:
+                    seen.add(sha)
+                    commits.append((sha, msg))
+                if len(commits) >= 3:
+                    break
+
+    # 5) REST latest repo commits fallback if search returned fewer than 3 commits
+    if len(commits) < 3:
+        repos = _http_json(
+            f"https://api.github.com/users/{quoted_user}/repos?sort=pushed&per_page=6",
+            token=api_token,
+        )
         if isinstance(repos, list):
             seen = {s for s, _ in commits}
             pool: list[tuple[str, str, str]] = []
@@ -344,7 +411,10 @@ def fetch_github_activity() -> tuple[list[list[int]], list[tuple[str, str]], str
                 rname = repo.get("name")
                 if not rname:
                     continue
-                rc = _http_json(f"https://api.github.com/repos/{GITHUB_USER}/{rname}/commits?per_page=4")
+                rc = _http_json(
+                    f"https://api.github.com/repos/{quoted_user}/{urllib.parse.quote(rname)}/commits?per_page=4",
+                    token=api_token,
+                )
                 if isinstance(rc, list):
                     for item in rc:
                         sha = (item.get("sha") or "")[:7]
@@ -370,7 +440,7 @@ def fetch_github_activity() -> tuple[list[list[int]], list[tuple[str, str]], str
         if d_sha not in {s for s, _ in commits}:
             commits.append((d_sha, d_msg))
 
-    return heatmap, commits[:3], badge_title, badge_sub
+    return heatmap, commits[:3], badge_title, badge_sub, badge_meta
 
 
 def measure_pixel_text(text: str, scale: int) -> int:
@@ -421,6 +491,7 @@ def build_hero_svg(
     commits: list[tuple[str, str]],
     badge_title: str,
     badge_sub: str,
+    badge_meta: str = "CI: PASS",
 ) -> str:
     c = THEMES[mode]
     is_dark = c["is_dark"]
@@ -579,7 +650,7 @@ def build_hero_svg(
     <text x="368" y="122" class="mono" font-size="7.5" font-weight="700" letter-spacing="0.8" fill="#cbd5e1">GITHUB // @{xml_escape(GITHUB_USER.upper())}</text>
     <text x="486" y="140" class="mono" font-size="7.5" font-weight="700" fill="#39d353">{xml_escape(badge_title)}</text>
     <text x="486" y="150" class="mono" font-size="7.2" font-weight="600" fill="#94a3b8">{xml_escape(badge_sub)}</text>
-    <text x="486" y="160" class="mono" font-size="7.2" font-weight="600" fill="#4cc9f0">CI: PASS</text>
+    <text x="486" y="160" class="mono" font-size="7.2" font-weight="600" fill="#4cc9f0">{xml_escape(badge_meta)}</text>
     {commit_texts}"""
 
     keyboard = (
@@ -603,18 +674,22 @@ def build_hero_svg(
     )
 
     swe_font = {
-        "S": ["###", "#..", "###", "..#", "###"],
-        "W": ["#.#", "#.#", "#.#", "###", "#.#"],
-        "E": ["###", "#..", "##.", "#..", "###"],
+        "S": [".###", "#...", ".##.", "...#", "###."],
+        "W": ["#...#", "#...#", "#.#.#", "#.#.#", ".#.#."],
+        "E": ["####", "#...", "###.", "#...", "####"],
     }
     swe_rects = ""
-    sx, sy, px = 446, 274, 4
+    px = 4
+    total_cols = sum(len(swe_font[ch][0]) for ch in "SWE") + 2  # 4 + 5 + 4 + 2 gaps = 15 cols (60px)
+    sx = 418 + (100 - total_cols * px) // 2  # 438, centered inside hoodie x=418..518
+    sy = 274
     for ch in "SWE":
-        for ry, row in enumerate(swe_font[ch]):
+        glyph = swe_font[ch]
+        for ry, row in enumerate(glyph):
             for rx, bit in enumerate(row):
                 if bit == "#":
                     swe_rects += f'<rect x="{sx + rx * px}" y="{sy + ry * px}" width="{px}" height="{px}" fill="{c["swe_col"]}"/>'
-        sx += 4 * px
+        sx += (len(glyph[0]) + 1) * px
 
     awake_mahmoud = f"""
     <g id="awake-coder">
@@ -811,10 +886,10 @@ def validate_svg(path: str, content: str) -> None:
 
 def main() -> None:
     os.makedirs(ASSETS_DIR, exist_ok=True)
-    heatmap, commits, badge_title, badge_sub = fetch_github_activity()
-    print(f"Hero data | badge={badge_title!r} / {badge_sub!r} | commits={commits}")
+    heatmap, commits, badge_title, badge_sub, badge_meta = fetch_github_activity()
+    print(f"Hero data | badge={badge_title!r} / {badge_sub!r} / {badge_meta!r} | commits={commits}")
     for mode in ("dark", "light"):
-        svg = build_hero_svg(mode, heatmap, commits, badge_title, badge_sub)
+        svg = build_hero_svg(mode, heatmap, commits, badge_title, badge_sub, badge_meta)
         validate_svg(f"hero-{mode}.svg", svg)
         out = os.path.join(ASSETS_DIR, f"hero-{mode}.svg")
         with open(out, "w", encoding="utf-8") as f:
