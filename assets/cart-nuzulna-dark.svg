@@ -1,83 +1,202 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 96" width="430" height="96" role="img" aria-labelledby="ct-nuzulna-dark">
-  <title id="ct-nuzulna-dark">CART-01 — NUZULNA (MODULAR BACKEND PLATFORM)</title>
-  <desc id="cd-nuzulna-dark">16-bit cartridge label for NUZULNA — MODULAR BACKEND PLATFORM (190+ APIs).</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 212" width="430" height="212" role="img" aria-labelledby="c2t-nuzulna-dark">
+  <title id="c2t-nuzulna-dark">CART-01 — NUZULNA (MODULAR BACKEND PLATFORM)</title>
+  <defs>
+    <clipPath id="c2clip-nuzulna-dark">
+      <rect x="16" y="68" width="398" height="128"/>
+    </clipPath>
+    <pattern id="c2scan-nuzulna-dark" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000000" fill-opacity="0.09"/>
+    </pattern>
+  </defs>
   <style>
     .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    .ar { font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif; }
     @keyframes blinkDot {
       0%, 49% { opacity: 1; }
-      50%, 100% { opacity: 0.25; }
+      50%, 100% { opacity: 0.22; }
     }
-    .blink { animation: blinkDot 1.3s steps(1, end) infinite; }
-    @keyframes pulseSlow {
+    .blink { animation: blinkDot 1.2s steps(1, end) infinite; }
+    @keyframes pulseSoft {
       0%, 100% { opacity: 1; }
-      50% { opacity: 0.35; }
+      50% { opacity: 0.4; }
     }
-    .pulse { animation: pulseSlow 2.2s ease-in-out infinite; }
+    .pulse { animation: pulseSoft 2.2s ease-in-out infinite; }
     @media (prefers-reduced-motion: reduce) {
       .blink, .pulse { animation: none !important; opacity: 1 !important; }
       animate, animateTransform { display: none !important; }
     }</style>
-  <rect width="430" height="96" fill="#0d1117"/>
+  <rect width="430" height="212" fill="#0d1117"/>
   <g shape-rendering="crispEdges">
-    <!-- Shadow -->
-    <rect x="8" y="8" width="418" height="84" fill="#0a0e1a"/>
-    <!-- Cartridge body -->
-    <rect x="4" y="4" width="418" height="84" fill="#1e2438"/>
+    <rect x="8" y="8" width="418" height="198" fill="#0a0e1a"/>
+    <rect x="4" y="4" width="418" height="198" fill="#1e2438"/>
     <rect x="4" y="4" width="418" height="3" fill="#2f3858"/>
     <rect x="18" y="8" width="5" height="6" fill="#0a0e1a"/><rect x="28" y="8" width="5" height="6" fill="#0a0e1a"/><rect x="38" y="8" width="5" height="6" fill="#0a0e1a"/><rect x="48" y="8" width="5" height="6" fill="#0a0e1a"/><rect x="58" y="8" width="5" height="6" fill="#0a0e1a"/><rect x="68" y="8" width="5" height="6" fill="#0a0e1a"/>
-    <!-- Top serial strip -->
     <rect x="92" y="7" width="318" height="10" fill="#0b0f1c"/>
     <rect x="92" y="7" width="6" height="10" fill="#4cc9f0"/>
-    <!-- Inner label screen -->
-    <rect x="12" y="20" width="406" height="62" fill="#3b4261"/>
-    <rect x="14" y="22" width="402" height="58" fill="#4cc9f0"/>
-    <rect x="16" y="24" width="398" height="54" fill="#13182b"/>
-    <!-- Left genre color block -->
-    <rect x="16" y="24" width="64" height="54" fill="#1a223b"/>
-    <rect x="80" y="24" width="2" height="54" fill="#4cc9f0"/>
-    <!-- Pixel Icon -->
-    <rect x="44" y="30" width="8" height="4" fill="#4cc9f0"/>
-      <rect x="40" y="34" width="4" height="4" fill="#4cc9f0"/>
-      <rect x="44" y="34" width="8" height="4" fill="#ffd166"/>
-      <rect x="52" y="34" width="4" height="4" fill="#4cc9f0"/>
-      <rect x="36" y="38" width="4" height="4" fill="#4cc9f0"/>
-      <rect x="40" y="38" width="16" height="4" fill="#ffd166"/>
-      <rect x="56" y="38" width="4" height="4" fill="#4cc9f0"/>
-      <rect x="32" y="42" width="4" height="4" fill="#4cc9f0"/>
-      <rect x="36" y="42" width="24" height="4" fill="#ffd166"/>
-      <rect x="60" y="42" width="4" height="4" fill="#4cc9f0"/>
-      <rect x="28" y="46" width="40" height="4" fill="#4cc9f0"/>
-      <rect x="32" y="50" width="4" height="4" fill="#4cc9f0"/>
-      <rect x="44" y="50" width="8" height="4" fill="#4cc9f0"/>
-      <rect x="60" y="50" width="4" height="4" fill="#4cc9f0"/>
-      <rect x="32" y="54" width="4" height="4" fill="#4cc9f0"/>
-      <rect x="40" y="54" width="4" height="4" fill="#e2e8f0"/>
-      <rect x="44" y="54" width="8" height="4" fill="#4cc9f0"/>
-      <rect x="52" y="54" width="4" height="4" fill="#e2e8f0"/>
-      <rect x="60" y="54" width="4" height="4" fill="#4cc9f0"/>
-      <rect x="32" y="58" width="4" height="4" fill="#4cc9f0"/>
-      <rect x="44" y="58" width="8" height="4" fill="#4cc9f0"/>
-      <rect x="60" y="58" width="4" height="4" fill="#4cc9f0"/>
-      <rect x="32" y="62" width="4" height="4" fill="#4cc9f0"/>
-      <rect x="40" y="62" width="4" height="4" fill="#e2e8f0"/>
-      <rect x="44" y="62" width="8" height="4" fill="#4cc9f0"/>
-      <rect x="52" y="62" width="4" height="4" fill="#e2e8f0"/>
-      <rect x="60" y="62" width="4" height="4" fill="#4cc9f0"/>
-      <rect x="32" y="66" width="4" height="4" fill="#4cc9f0"/>
-      <rect x="44" y="66" width="8" height="4" fill="#ffd166"/>
-      <rect x="60" y="66" width="4" height="4" fill="#4cc9f0"/>
-      <rect x="32" y="70" width="4" height="4" fill="#4cc9f0"/>
-      <rect x="44" y="70" width="8" height="4" fill="#ffd166"/>
-      <rect x="60" y="70" width="4" height="4" fill="#4cc9f0"/>
-      <rect x="28" y="74" width="40" height="4" fill="#4cc9f0"/>
-    
-    <!-- LED status light -->
-    <rect x="398" y="30" width="6" height="6" fill="#4cc9f0" class="blink"/>
-    <!-- Metric pill -->
-    <rect x="330" y="44" width="80" height="20" fill="#0d2333"/><rect x="330" y="44" width="80" height="1" fill="#4cc9f0"/><rect x="330" y="63" width="80" height="1" fill="#4cc9f0"/><rect x="330" y="44" width="3" height="20" fill="#4cc9f0"/><rect x="409" y="44" width="1" height="20" fill="#4cc9f0"/>
+    <rect x="12" y="20" width="406" height="42" fill="#3b4261"/>
+    <rect x="14" y="22" width="402" height="38" fill="#4cc9f0"/>
+    <rect x="16" y="24" width="398" height="34" fill="#13182b"/>
+    <rect x="326" y="29" width="82" height="19" fill="#0d2333"/><rect x="326" y="29" width="82" height="1" fill="#4cc9f0"/><rect x="326" y="47" width="82" height="1" fill="#4cc9f0"/><rect x="326" y="29" width="3" height="19" fill="#4cc9f0"/><rect x="407" y="29" width="1" height="19" fill="#4cc9f0"/>
+    <rect x="12" y="64" width="406" height="136" fill="#3b4261"/>
+    <rect x="14" y="66" width="402" height="132" fill="#4cc9f0"/>
+    <rect x="16" y="68" width="398" height="128" fill="#0f1424"/>
   </g>
   <text x="104" y="15" class="mono" font-size="8" font-weight="700" letter-spacing="1.4" fill="#e2e8f0">CART-01  //  LOADED</text>
-  <text x="94" y="50" class="mono" font-size="16" font-weight="700" letter-spacing="1.4" fill="#e2e8f0">NUZULNA</text>
-  <text x="94" y="68" class="mono" font-size="9.5" font-weight="700" letter-spacing="0.9" fill="#4cc9f0">MODULAR BACKEND PLATFORM</text>
-  <text x="371" y="57.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" letter-spacing="0.6" fill="#4cc9f0">190+ APIs</text>
+  <text x="26" y="41" class="mono" font-size="14.5" font-weight="700" letter-spacing="1.2" fill="#e2e8f0">NUZULNA</text>
+  <text x="26" y="53" class="mono" font-size="8.2" font-weight="700" letter-spacing="0.9" fill="#4cc9f0">MODULAR BACKEND PLATFORM</text>
+  <text x="368" y="41.5" text-anchor="middle" class="mono" font-size="9.2" font-weight="700" letter-spacing="0.6" fill="#4cc9f0">190+ APIs</text>
+  <g clip-path="url(#c2clip-nuzulna-dark)">
+    
+    <g>
+      <g shape-rendering="crispEdges"><rect x="24" y="94" width="382" height="42" fill="#131c33"/><rect x="24" y="94" width="382" height="1" fill="#334155"/><rect x="24" y="135" width="382" height="1" fill="#334155"/><rect x="24" y="94" width="4" height="42" fill="#4cc9f0"/><rect x="42" y="102" width="6" height="3" fill="#4cc9f0"/>
+      <rect x="39" y="105" width="12" height="3" fill="#4cc9f0"/>
+      <rect x="36" y="108" width="6" height="3" fill="#4cc9f0"/>
+      <rect x="42" y="108" width="6" height="3" fill="#fef08a"/>
+      <rect x="48" y="108" width="6" height="3" fill="#4cc9f0"/>
+      <rect x="33" y="111" width="24" height="3" fill="#4cc9f0"/>
+      <rect x="36" y="114" width="3" height="3" fill="#4cc9f0"/>
+      <rect x="42" y="114" width="6" height="3" fill="#4cc9f0"/>
+      <rect x="51" y="114" width="3" height="3" fill="#4cc9f0"/>
+      <rect x="36" y="117" width="3" height="3" fill="#4cc9f0"/>
+      <rect x="39" y="117" width="3" height="3" fill="#38bdf8"/>
+      <rect x="42" y="117" width="6" height="3" fill="#4cc9f0"/>
+      <rect x="48" y="117" width="3" height="3" fill="#38bdf8"/>
+      <rect x="51" y="117" width="3" height="3" fill="#4cc9f0"/>
+      <rect x="36" y="120" width="3" height="3" fill="#4cc9f0"/>
+      <rect x="42" y="120" width="6" height="3" fill="#4cc9f0"/>
+      <rect x="51" y="120" width="3" height="3" fill="#4cc9f0"/>
+      <rect x="36" y="123" width="3" height="3" fill="#4cc9f0"/>
+      <rect x="42" y="123" width="6" height="3" fill="#4cc9f0"/>
+      <rect x="51" y="123" width="3" height="3" fill="#4cc9f0"/><rect x="318" y="118" width="80" height="12" fill="#0d2b1c"/><rect x="318" y="118" width="80" height="1" fill="#38ef7d"/><rect x="318" y="129" width="80" height="1" fill="#38ef7d"/></g><text x="72" y="112" class="mono" font-size="10.5" font-weight="700" fill="#e2e8f0">Maadi Garden 2BR</text><text x="72" y="127" class="mono" font-size="8" font-weight="600" fill="#94a3b8">2 BED · 110m² · VERIFIED</text><text x="398" y="112" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#38ef7d">18,500 EGP/mo</text><text x="358" y="127" text-anchor="middle" class="mono" font-size="7.5" font-weight="700" fill="#38ef7d">RENT NOW</text><g shape-rendering="crispEdges"><rect x="24" y="142" width="382" height="42" fill="#131c33"/><rect x="24" y="142" width="382" height="1" fill="#334155"/><rect x="24" y="183" width="382" height="1" fill="#334155"/><rect x="24" y="142" width="4" height="42" fill="#ffd166"/><rect x="42" y="150" width="6" height="3" fill="#ffd166"/>
+      <rect x="39" y="153" width="12" height="3" fill="#ffd166"/>
+      <rect x="36" y="156" width="6" height="3" fill="#ffd166"/>
+      <rect x="42" y="156" width="6" height="3" fill="#fef08a"/>
+      <rect x="48" y="156" width="6" height="3" fill="#ffd166"/>
+      <rect x="33" y="159" width="24" height="3" fill="#ffd166"/>
+      <rect x="36" y="162" width="3" height="3" fill="#ffd166"/>
+      <rect x="42" y="162" width="6" height="3" fill="#ffd166"/>
+      <rect x="51" y="162" width="3" height="3" fill="#ffd166"/>
+      <rect x="36" y="165" width="3" height="3" fill="#ffd166"/>
+      <rect x="39" y="165" width="3" height="3" fill="#38bdf8"/>
+      <rect x="42" y="165" width="6" height="3" fill="#ffd166"/>
+      <rect x="48" y="165" width="3" height="3" fill="#38bdf8"/>
+      <rect x="51" y="165" width="3" height="3" fill="#ffd166"/>
+      <rect x="36" y="168" width="3" height="3" fill="#ffd166"/>
+      <rect x="42" y="168" width="6" height="3" fill="#ffd166"/>
+      <rect x="51" y="168" width="3" height="3" fill="#ffd166"/>
+      <rect x="36" y="171" width="3" height="3" fill="#ffd166"/>
+      <rect x="42" y="171" width="6" height="3" fill="#ffd166"/>
+      <rect x="51" y="171" width="3" height="3" fill="#ffd166"/><rect x="318" y="166" width="80" height="12" fill="#0d2b1c"/><rect x="318" y="166" width="80" height="1" fill="#38ef7d"/><rect x="318" y="177" width="80" height="1" fill="#38ef7d"/></g><text x="72" y="160" class="mono" font-size="10.5" font-weight="700" fill="#e2e8f0">Zamalek Nile Loft</text><text x="72" y="175" class="mono" font-size="8" font-weight="600" fill="#94a3b8">3 BED · 145m² · FURNISHED</text><text x="398" y="160" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#38ef7d">24,000 EGP/mo</text><text x="358" y="175" text-anchor="middle" class="mono" font-size="7.5" font-weight="700" fill="#38ef7d">RENT NOW</text><g shape-rendering="crispEdges"><rect x="24" y="190" width="382" height="42" fill="#131c33"/><rect x="24" y="190" width="382" height="1" fill="#334155"/><rect x="24" y="231" width="382" height="1" fill="#334155"/><rect x="24" y="190" width="4" height="42" fill="#38ef7d"/><rect x="42" y="198" width="6" height="3" fill="#38ef7d"/>
+      <rect x="39" y="201" width="12" height="3" fill="#38ef7d"/>
+      <rect x="36" y="204" width="6" height="3" fill="#38ef7d"/>
+      <rect x="42" y="204" width="6" height="3" fill="#fef08a"/>
+      <rect x="48" y="204" width="6" height="3" fill="#38ef7d"/>
+      <rect x="33" y="207" width="24" height="3" fill="#38ef7d"/>
+      <rect x="36" y="210" width="3" height="3" fill="#38ef7d"/>
+      <rect x="42" y="210" width="6" height="3" fill="#38ef7d"/>
+      <rect x="51" y="210" width="3" height="3" fill="#38ef7d"/>
+      <rect x="36" y="213" width="3" height="3" fill="#38ef7d"/>
+      <rect x="39" y="213" width="3" height="3" fill="#38bdf8"/>
+      <rect x="42" y="213" width="6" height="3" fill="#38ef7d"/>
+      <rect x="48" y="213" width="3" height="3" fill="#38bdf8"/>
+      <rect x="51" y="213" width="3" height="3" fill="#38ef7d"/>
+      <rect x="36" y="216" width="3" height="3" fill="#38ef7d"/>
+      <rect x="42" y="216" width="6" height="3" fill="#38ef7d"/>
+      <rect x="51" y="216" width="3" height="3" fill="#38ef7d"/>
+      <rect x="36" y="219" width="3" height="3" fill="#38ef7d"/>
+      <rect x="42" y="219" width="6" height="3" fill="#38ef7d"/>
+      <rect x="51" y="219" width="3" height="3" fill="#38ef7d"/><rect x="318" y="214" width="80" height="12" fill="#0d2b1c"/><rect x="318" y="214" width="80" height="1" fill="#38ef7d"/><rect x="318" y="225" width="80" height="1" fill="#38ef7d"/></g><text x="72" y="208" class="mono" font-size="10.5" font-weight="700" fill="#e2e8f0">New Cairo Duplex</text><text x="72" y="223" class="mono" font-size="8" font-weight="600" fill="#94a3b8">3 BED · 180m² · BALCONY</text><text x="398" y="208" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#38ef7d">21,000 EGP/mo</text><text x="358" y="223" text-anchor="middle" class="mono" font-size="7.5" font-weight="700" fill="#38ef7d">RENT NOW</text><g shape-rendering="crispEdges"><rect x="24" y="238" width="382" height="42" fill="#131c33"/><rect x="24" y="238" width="382" height="1" fill="#334155"/><rect x="24" y="279" width="382" height="1" fill="#334155"/><rect x="24" y="238" width="4" height="42" fill="#f72585"/><rect x="42" y="246" width="6" height="3" fill="#f72585"/>
+      <rect x="39" y="249" width="12" height="3" fill="#f72585"/>
+      <rect x="36" y="252" width="6" height="3" fill="#f72585"/>
+      <rect x="42" y="252" width="6" height="3" fill="#fef08a"/>
+      <rect x="48" y="252" width="6" height="3" fill="#f72585"/>
+      <rect x="33" y="255" width="24" height="3" fill="#f72585"/>
+      <rect x="36" y="258" width="3" height="3" fill="#f72585"/>
+      <rect x="42" y="258" width="6" height="3" fill="#f72585"/>
+      <rect x="51" y="258" width="3" height="3" fill="#f72585"/>
+      <rect x="36" y="261" width="3" height="3" fill="#f72585"/>
+      <rect x="39" y="261" width="3" height="3" fill="#38bdf8"/>
+      <rect x="42" y="261" width="6" height="3" fill="#f72585"/>
+      <rect x="48" y="261" width="3" height="3" fill="#38bdf8"/>
+      <rect x="51" y="261" width="3" height="3" fill="#f72585"/>
+      <rect x="36" y="264" width="3" height="3" fill="#f72585"/>
+      <rect x="42" y="264" width="6" height="3" fill="#f72585"/>
+      <rect x="51" y="264" width="3" height="3" fill="#f72585"/>
+      <rect x="36" y="267" width="3" height="3" fill="#f72585"/>
+      <rect x="42" y="267" width="6" height="3" fill="#f72585"/>
+      <rect x="51" y="267" width="3" height="3" fill="#f72585"/><rect x="318" y="262" width="80" height="12" fill="#0d2b1c"/><rect x="318" y="262" width="80" height="1" fill="#38ef7d"/><rect x="318" y="273" width="80" height="1" fill="#38ef7d"/></g><text x="72" y="256" class="mono" font-size="10.5" font-weight="700" fill="#e2e8f0">Dokki Modern Flat</text><text x="72" y="271" class="mono" font-size="8" font-weight="600" fill="#94a3b8">2 BED · 95m² · AVAILABLE</text><text x="398" y="256" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#38ef7d">13,500 EGP/mo</text><text x="358" y="271" text-anchor="middle" class="mono" font-size="7.5" font-weight="700" fill="#38ef7d">RENT NOW</text><g shape-rendering="crispEdges"><rect x="24" y="286" width="382" height="42" fill="#131c33"/><rect x="24" y="286" width="382" height="1" fill="#334155"/><rect x="24" y="327" width="382" height="1" fill="#334155"/><rect x="24" y="286" width="4" height="42" fill="#4cc9f0"/><rect x="42" y="294" width="6" height="3" fill="#4cc9f0"/>
+      <rect x="39" y="297" width="12" height="3" fill="#4cc9f0"/>
+      <rect x="36" y="300" width="6" height="3" fill="#4cc9f0"/>
+      <rect x="42" y="300" width="6" height="3" fill="#fef08a"/>
+      <rect x="48" y="300" width="6" height="3" fill="#4cc9f0"/>
+      <rect x="33" y="303" width="24" height="3" fill="#4cc9f0"/>
+      <rect x="36" y="306" width="3" height="3" fill="#4cc9f0"/>
+      <rect x="42" y="306" width="6" height="3" fill="#4cc9f0"/>
+      <rect x="51" y="306" width="3" height="3" fill="#4cc9f0"/>
+      <rect x="36" y="309" width="3" height="3" fill="#4cc9f0"/>
+      <rect x="39" y="309" width="3" height="3" fill="#38bdf8"/>
+      <rect x="42" y="309" width="6" height="3" fill="#4cc9f0"/>
+      <rect x="48" y="309" width="3" height="3" fill="#38bdf8"/>
+      <rect x="51" y="309" width="3" height="3" fill="#4cc9f0"/>
+      <rect x="36" y="312" width="3" height="3" fill="#4cc9f0"/>
+      <rect x="42" y="312" width="6" height="3" fill="#4cc9f0"/>
+      <rect x="51" y="312" width="3" height="3" fill="#4cc9f0"/>
+      <rect x="36" y="315" width="3" height="3" fill="#4cc9f0"/>
+      <rect x="42" y="315" width="6" height="3" fill="#4cc9f0"/>
+      <rect x="51" y="315" width="3" height="3" fill="#4cc9f0"/><rect x="318" y="310" width="80" height="12" fill="#0d2b1c"/><rect x="318" y="310" width="80" height="1" fill="#38ef7d"/><rect x="318" y="321" width="80" height="1" fill="#38ef7d"/></g><text x="72" y="304" class="mono" font-size="10.5" font-weight="700" fill="#e2e8f0">Maadi Garden 2BR</text><text x="72" y="319" class="mono" font-size="8" font-weight="600" fill="#94a3b8">2 BED · 110m² · VERIFIED</text><text x="398" y="304" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#38ef7d">18,500 EGP/mo</text><text x="358" y="319" text-anchor="middle" class="mono" font-size="7.5" font-weight="700" fill="#38ef7d">RENT NOW</text><g shape-rendering="crispEdges"><rect x="24" y="334" width="382" height="42" fill="#131c33"/><rect x="24" y="334" width="382" height="1" fill="#334155"/><rect x="24" y="375" width="382" height="1" fill="#334155"/><rect x="24" y="334" width="4" height="42" fill="#ffd166"/><rect x="42" y="342" width="6" height="3" fill="#ffd166"/>
+      <rect x="39" y="345" width="12" height="3" fill="#ffd166"/>
+      <rect x="36" y="348" width="6" height="3" fill="#ffd166"/>
+      <rect x="42" y="348" width="6" height="3" fill="#fef08a"/>
+      <rect x="48" y="348" width="6" height="3" fill="#ffd166"/>
+      <rect x="33" y="351" width="24" height="3" fill="#ffd166"/>
+      <rect x="36" y="354" width="3" height="3" fill="#ffd166"/>
+      <rect x="42" y="354" width="6" height="3" fill="#ffd166"/>
+      <rect x="51" y="354" width="3" height="3" fill="#ffd166"/>
+      <rect x="36" y="357" width="3" height="3" fill="#ffd166"/>
+      <rect x="39" y="357" width="3" height="3" fill="#38bdf8"/>
+      <rect x="42" y="357" width="6" height="3" fill="#ffd166"/>
+      <rect x="48" y="357" width="3" height="3" fill="#38bdf8"/>
+      <rect x="51" y="357" width="3" height="3" fill="#ffd166"/>
+      <rect x="36" y="360" width="3" height="3" fill="#ffd166"/>
+      <rect x="42" y="360" width="6" height="3" fill="#ffd166"/>
+      <rect x="51" y="360" width="3" height="3" fill="#ffd166"/>
+      <rect x="36" y="363" width="3" height="3" fill="#ffd166"/>
+      <rect x="42" y="363" width="6" height="3" fill="#ffd166"/>
+      <rect x="51" y="363" width="3" height="3" fill="#ffd166"/><rect x="318" y="358" width="80" height="12" fill="#0d2b1c"/><rect x="318" y="358" width="80" height="1" fill="#38ef7d"/><rect x="318" y="369" width="80" height="1" fill="#38ef7d"/></g><text x="72" y="352" class="mono" font-size="10.5" font-weight="700" fill="#e2e8f0">Zamalek Nile Loft</text><text x="72" y="367" class="mono" font-size="8" font-weight="600" fill="#94a3b8">3 BED · 145m² · FURNISHED</text><text x="398" y="352" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#38ef7d">24,000 EGP/mo</text><text x="358" y="367" text-anchor="middle" class="mono" font-size="7.5" font-weight="700" fill="#38ef7d">RENT NOW</text><g shape-rendering="crispEdges"><rect x="24" y="382" width="382" height="42" fill="#131c33"/><rect x="24" y="382" width="382" height="1" fill="#334155"/><rect x="24" y="423" width="382" height="1" fill="#334155"/><rect x="24" y="382" width="4" height="42" fill="#38ef7d"/><rect x="42" y="390" width="6" height="3" fill="#38ef7d"/>
+      <rect x="39" y="393" width="12" height="3" fill="#38ef7d"/>
+      <rect x="36" y="396" width="6" height="3" fill="#38ef7d"/>
+      <rect x="42" y="396" width="6" height="3" fill="#fef08a"/>
+      <rect x="48" y="396" width="6" height="3" fill="#38ef7d"/>
+      <rect x="33" y="399" width="24" height="3" fill="#38ef7d"/>
+      <rect x="36" y="402" width="3" height="3" fill="#38ef7d"/>
+      <rect x="42" y="402" width="6" height="3" fill="#38ef7d"/>
+      <rect x="51" y="402" width="3" height="3" fill="#38ef7d"/>
+      <rect x="36" y="405" width="3" height="3" fill="#38ef7d"/>
+      <rect x="39" y="405" width="3" height="3" fill="#38bdf8"/>
+      <rect x="42" y="405" width="6" height="3" fill="#38ef7d"/>
+      <rect x="48" y="405" width="3" height="3" fill="#38bdf8"/>
+      <rect x="51" y="405" width="3" height="3" fill="#38ef7d"/>
+      <rect x="36" y="408" width="3" height="3" fill="#38ef7d"/>
+      <rect x="42" y="408" width="6" height="3" fill="#38ef7d"/>
+      <rect x="51" y="408" width="3" height="3" fill="#38ef7d"/>
+      <rect x="36" y="411" width="3" height="3" fill="#38ef7d"/>
+      <rect x="42" y="411" width="6" height="3" fill="#38ef7d"/>
+      <rect x="51" y="411" width="3" height="3" fill="#38ef7d"/><rect x="318" y="406" width="80" height="12" fill="#0d2b1c"/><rect x="318" y="406" width="80" height="1" fill="#38ef7d"/><rect x="318" y="417" width="80" height="1" fill="#38ef7d"/></g><text x="72" y="400" class="mono" font-size="10.5" font-weight="700" fill="#e2e8f0">New Cairo Duplex</text><text x="72" y="415" class="mono" font-size="8" font-weight="600" fill="#94a3b8">3 BED · 180m² · BALCONY</text><text x="398" y="400" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#38ef7d">21,000 EGP/mo</text><text x="358" y="415" text-anchor="middle" class="mono" font-size="7.5" font-weight="700" fill="#38ef7d">RENT NOW</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -192" dur="10s" repeatCount="indefinite"/>
+    </g>
+    <g shape-rendering="crispEdges">
+      <rect x="16" y="68" width="398" height="22" fill="#0b0f1c"/>
+      <rect x="16" y="89" width="398" height="1" fill="#4cc9f0"/>
+      <rect x="24" y="76" width="5" height="5" fill="#f72585"/>
+      <rect x="33" y="76" width="5" height="5" fill="#ffd166"/>
+      <rect x="42" y="76" width="5" height="5" fill="#38ef7d"/>
+      <rect x="56" y="72" width="234" height="14" fill="#0f172a"/>
+      <rect x="408" y="94" width="3" height="26" fill="#4cc9f0">
+        <animate attributeName="y" values="94;162;94" dur="10s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <text x="64" y="82" class="mono" font-size="8" font-weight="600" fill="#cbd5e1">nuzulna.vercel.app / listings</text>
+    <text x="398" y="82" text-anchor="end" class="mono" font-size="7.5" font-weight="700" fill="#4ade80">● 190+ APIs</text>
+    <rect x="16" y="68" width="398" height="128" fill="url(#c2scan-nuzulna-dark)" pointer-events="none"/>
+  </g>
 </svg>
